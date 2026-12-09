@@ -12,3 +12,7 @@ Implementation of Logistic Regression for a binary classification task from scra
 - Numpy
 - Matplotlib
 - Scikit-learn
+
+## References
+ - YouTube: Logistic Regression from Scratch in Python - https://youtu.be/S6iuhdYsGC8?si=8OM9RECvL7ZzJZrf
+ - Kaggle: Logistic regression from Scratch - https://www.kaggle.com/code/samuelcortinhas/logistic-regression-from-scratch/notebook
